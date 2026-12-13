@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetLove Pet Shop | Banho, tosa, veterinário e produtos para pets</title>
+  <meta name="description" content="PetLove Pet Shop: banho e tosa, atendimento veterinário e produtos para o seu cão ou gato, com muito carinho. Projeto demonstrativo.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="PetLove Pet Shop - ir para o início">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>PetLove</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#inicio" class="nav__link">Início</a>
+        <a href="#sobre" class="nav__link">Sobre nós</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#produtos" class="nav__link">Produtos</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>O melhor cuidado para quem faz parte da sua família!</h1>
+          <p>Banho, tosa, veterinário e tudo o que seu cão ou gato precisa, com carinho em cada atendimento.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" data-wa="Olá! Gostaria de agendar um horário na PetLove.">Agende seu horário</a>
+            <a class="btn btn--ghost" href="#servicos">Conheça os serviços</a>
+          </div>
+        </div>
+        <img class="hero__img" src="assets/hero.svg" alt="Cachorro e gato felizes lado a lado" width="520" height="470">
+      </div>
+    </section>
+
+    <!-- ===== SOBRE NÓS ===== -->
+    <section class="section section--beige" id="sobre">
+      <div class="container about">
+        <div>
+          <h2>Cuidar de pets é a nossa forma de amar</h2>
+          <p>A PetLove nasceu da paixão de um grupo de amigos por animais. Hoje somos um pet shop de bairro onde cada cão e cada gato é tratado pelo nome, com paciência e atenção aos detalhes.</p>
+          <p>Nossa missão é oferecer carinho, qualidade e cuidado em todos os serviços, para que seu pet volte para casa limpo, saudável e feliz.</p>
+        </div>
+        <ul class="about__values">
+          <li><strong>Carinho</strong> Cada pet é recebido com afeto e sem pressa.</li>
+          <li><strong>Qualidade</strong> Produtos selecionados e profissionais atualizados.</li>
+          <li><strong>Confiança</strong> Transparência com você, do início ao fim.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Nossos serviços</h2>
+          <p>Tudo para o bem-estar do seu pet em um só lugar.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🛁</div>
+            <h3>Banho e tosa</h3>
+            <p>Banho com produtos suaves e tosa na medida certa para cada raça.</p>
+            <a class="card__link" data-wa="Olá! Gostaria de agendar Banho e Tosa.">Agendar</a>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">✂️</div>
+            <h3>Tosa higiênica</h3>
+            <p>Mais conforto e higiene nas regiões sensíveis, com cuidado e rapidez.</p>
+            <a class="card__link" data-wa="Olá! Gostaria de agendar Tosa Higiênica.">Agendar</a>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">💧</div>
+            <h3>Hidratação de pelos</h3>
+            <p>Pelagem macia, brilhante e protegida, com tratamentos indicados ao tipo de pelo.</p>
+            <a class="card__link" data-wa="Olá! Gostaria de agendar Hidratação de Pelos.">Agendar</a>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🐾</div>
+            <h3>Cuidados com as unhas</h3>
+            <p>Corte e lixa das unhas para evitar machucados e garantir passos confortáveis.</p>
+            <a class="card__link" data-wa="Olá! Gostaria de agendar Cuidados com as Unhas.">Agendar</a>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🩺</div>
+            <h3>Atendimento veterinário</h3>
+            <p>Consultas, vacinas e acompanhamento com veterinários experientes.</p>
+            <a class="card__link" data-wa="Olá! Gostaria de agendar uma consulta veterinária.">Agendar</a>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🎀</div>
+            <h3>Estética animal</h3>
+            <p>Laços, bandanas e acabamentos especiais para deixar seu pet ainda mais charmoso.</p>
+            <a class="card__link" data-wa="Olá! Gostaria de agendar Estética Animal.">Agendar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUTOS ===== -->
+    <section class="section section--green" id="produtos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Produtos para o seu pet</h2>
+          <p>Uma seleção de itens para alimentar, divertir e aconchegar. Preços fictícios.</p>
+        </div>
+        <div class="grid">
+          <article class="product">
+            <div class="product__img product__img--a" aria-hidden="true">🥣</div>
+            <h3>Ração premium</h3>
+            <p class="product__price">A partir de R$ 89,90</p>
+            <a class="btn btn--small" data-wa="Olá! Tenho interesse em ração premium.">Pedir no WhatsApp</a>
+          </article>
+          <article class="product">
+            <div class="product__img product__img--b" aria-hidden="true">🎾</div>
+            <h3>Brinquedos</h3>
+            <p class="product__price">A partir de R$ 19,90</p>
+            <a class="btn btn--small" data-wa="Olá! Tenho interesse em brinquedos para pets.">Pedir no WhatsApp</a>
+          </article>
+          <article class="product">
+            <div class="product__img product__img--c" aria-hidden="true">🦮</div>
+            <h3>Coleiras e guias</h3>
+            <p class="product__price">A partir de R$ 34,90</p>
+            <a class="btn btn--small" data-wa="Olá! Tenho interesse em coleiras e guias.">Pedir no WhatsApp</a>
+          </article>
+          <article class="product">
+            <div class="product__img product__img--d" aria-hidden="true">🛏️</div>
+            <h3>Caminhas</h3>
+            <p class="product__price">A partir de R$ 79,90</p>
+            <a class="btn btn--small" data-wa="Olá! Tenho interesse em caminhas para pets.">Pedir no WhatsApp</a>
+          </article>
+          <article class="product">
+            <div class="product__img product__img--a" aria-hidden="true">🧥</div>
+            <h3>Roupinhas e acessórios</h3>
+            <p class="product__price">A partir de R$ 29,90</p>
+            <a class="btn btn--small" data-wa="Olá! Tenho interesse em roupinhas e acessórios.">Pedir no WhatsApp</a>
+          </article>
+          <article class="product">
+            <div class="product__img product__img--b" aria-hidden="true">🍖</div>
+            <h3>Petiscos naturais</h3>
+            <p class="product__price">A partir de R$ 14,90</p>
+            <a class="btn btn--small" data-wa="Olá! Tenho interesse em petiscos naturais.">Pedir no WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIFERENCIAIS ===== -->
+    <section class="section" id="diferenciais">
+      <div class="container">
+        <div class="section__head">
+          <h2>Por que escolher a PetLove?</h2>
+          <p>Pequenos cuidados que fazem toda a diferença.</p>
+        </div>
+        <div class="grid grid--4">
+          <div class="feature"><span aria-hidden="true">🎓</span><h3>Profissionais qualificados</h3><p>Equipe treinada e apaixonada por animais.</p></div>
+          <div class="feature"><span aria-hidden="true">🛡️</span><h3>Ambiente seguro</h3><p>Espaço limpo, calmo e monitorado.</p></div>
+          <div class="feature"><span aria-hidden="true">🤝</span><h3>Atendimento personalizado</h3><p>Cada pet tem necessidades e ritmo próprios.</p></div>
+          <div class="feature"><span aria-hidden="true">❤️</span><h3>Amor pelos animais</h3><p>Tratamos o seu pet como se fosse nosso.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DEPOIMENTOS ===== -->
+    <section class="section section--beige" id="depoimentos">
+      <div class="container">
+        <div class="section__head">
+          <h2>Quem confia, recomenda</h2>
+          <p>Depoimentos fictícios, apenas para demonstração.</p>
+        </div>
+        <div class="grid">
+          <figure class="quote">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>A Mel voltou cheirosa e tranquila. Nunca a vi tão relaxada depois de um banho!</blockquote>
+            <figcaption><strong>Camila Rocha</strong>, tutora da Mel</figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>O veterinário explicou tudo com paciência e o Thor saiu abanando o rabo.</blockquote>
+            <figcaption><strong>Rafael Mendes</strong>, tutor do Thor</figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>Minha gatinha é medrosa e foi tratada com muito carinho. Já virou nosso pet shop de confiança.</blockquote>
+            <figcaption><strong>Juliana Alves</strong>, tutora da Luna</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="section" id="contato">
+      <div class="container contact">
+        <div>
+          <h2>Vamos cuidar do seu pet?</h2>
+          <p>Fale com a gente e agende o melhor horário para você.</p>
+          <a class="btn btn--whatsapp" data-wa="Olá! Vim pelo site da PetLove e gostaria de mais informações.">Falar pelo WhatsApp</a>
+        </div>
+        <ul class="contact__list">
+          <li><strong>Telefone</strong> <a data-tel data-phone href="tel:+5511999990000">(11) 99999-0000</a></li>
+          <li><strong>Endereço</strong> Rua das Patinhas, 123, Jardim Feliz, São Paulo/SP (fictício)</li>
+          <li><strong>Horário</strong> Segunda a sexta, 8h às 18h<br>Sábado, 8h às 14h</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#inicio" class="logo logo--light"><img src="assets/logo.svg" alt="" width="40" height="40"><span>PetLove Pet Shop</span></a>
+        <p>Carinho, qualidade e cuidado para quem você ama.</p>
+      </div>
+      <nav aria-label="Links rápidos">
+        <h4>Links rápidos</h4>
+        <a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#produtos">Produtos</a><a href="#contato">Contato</a>
+      </nav>
+      <div>
+        <h4>Fale com a gente</h4>
+        <a data-tel data-phone href="tel:+5511999990000">(11) 99999-0000</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> PetLove Pet Shop. Todos os direitos reservados. Site fictício para portfólio.</p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="wa-float" data-wa="Olá! Vim pelo site da PetLove e gostaria de ajuda." aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.6-5.5-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4A10.6 10.6 0 1 1 16 26.600zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.300 3.400 14.500 14.500 0 0 0 5.600 4.900c2 .8 2.800.9 3.800.7a3.200 3.200 0 0 0 2.100-1.500 2.600 2.600 0 0 0 .2-1.500c-.1-.1-.3-.2-.7-.4z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
